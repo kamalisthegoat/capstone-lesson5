@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+
+    <body>
+        <section>
+            <img class="hh" src="schhool.jpg" style="height: 500px; width: 1280px;">
+            <img class="hh" src="teacher.jpg" style="height: 500px; width: 1280px;">
+            <img class="hh" src="student.jpeg" style="height: 500px; width: 1280px;">
+        </section>
+
+        <script>
+            var KK = 0;
+            carousel()
+            function carousel() {
+                var i;
+                var x = document.getElementsByClassName("hh");
+                for(i = 0; i < x.length; i++) {
+                    x[i].style.display = "none";
+                }
+                KK++;
+                if(KK > x.length) { KK = 1 }
+                x[KK - 1].style.display = "block";
+                setTimeout(carousel, 2000);
+
+
+            }
+
+        </script>
+    </body>
+</html>
